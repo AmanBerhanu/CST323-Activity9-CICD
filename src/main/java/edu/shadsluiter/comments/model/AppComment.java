@@ -7,6 +7,7 @@ public class AppComment {
     private int id;
     private String author;
     private String content; 
+    private LocalDateTime createdAt = LocalDateTime.now();
 
     public AppComment(int id, String author, String content ) {
         this.id = id;
@@ -37,7 +38,13 @@ public class AppComment {
     public void setId(int id) {
         this.id = id;
     }
- 
+    public LocalDateTime getCreatedAt() {
+        return createdAt;
+    }
+
+    public void setCreatedAt(LocalDateTime createdAt) {
+        this.createdAt = createdAt;
+    }
     
 
     @Override
