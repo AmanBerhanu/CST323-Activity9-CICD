@@ -105,7 +105,29 @@
     <div class="container">
 
         <h1>Welcome to Amanuel's Comments Application!</h1>
+		<form method="get" th:action="@{/}">
 
+		    <label for="filterAuthor">Filter by Author</label>
+
+		    <input type="text"
+		           id="filterAuthor"
+		           name="author"
+		           th:value="${author}"
+		           placeholder="Enter author's name">
+
+		    <button type="submit">Filter</button>
+
+		    <a th:href="@{/}">Clear Filter</a>
+
+		</form>
+
+		<p>
+		    Showing
+		    <strong th:text="${displayedCount}"></strong>
+		    of
+		    <strong th:text="${totalCount}"></strong>
+		    comments
+		</p>
 		<table>
 		    <thead>
 		        <tr>
